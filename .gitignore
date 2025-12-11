@@ -1,0 +1,36 @@
+# Сборка
+build/
+bin/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Данные приложения
+notes_data.txt
+.notes_data.txt
+
+# Компиляторы
+*.a
+*.lib
+*.dll
+*.so
+*.dylib

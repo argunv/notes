@@ -1,0 +1,34 @@
+Copyright (c) 2025 Vladislav Argun
+
+All rights reserved.
+
+This software and all source code contained in this repository are the exclusive
+property of the author. No part of this software may be used, copied, modified,
+merged, published, distributed, sublicensed, reverse engineered, sold, or
+incorporated into other software, in whole or in part, without prior written
+permission from the author.
+
+Permission to use this software may be granted only through a separate written
+license agreement signed by the author. Any use of the software without such
+permission is strictly prohibited.
+
+The software is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and noninfringement. In no event shall the
+author be liable for any claim, damages, or other liability, whether in an
+action of contract, tort, or otherwise, arising from, out of, or in connection
+with the software or the use or other dealings in the software.
+
+-------------------------------------------------------------------------------
+Qt Framework Notice
+-------------------------------------------------------------------------------
+
+This software uses the Qt framework (https://qt.io), which is available under
+the GNU Lesser General Public License (LGPL) version 3.
+
+Qt is dynamically linked and not modified. A copy of the LGPL v3 license is
+available at: https://www.gnu.org/licenses/lgpl-3.0.html
+
+Users may replace or relink the Qt libraries in accordance with the terms of
+the LGPL. The use of Qt does not grant users any rights to this software
+beyond those explicitly stated in this license.
